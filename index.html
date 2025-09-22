@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Pokémon - Pokedex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="pokedex-container">
+        <div class="pokedex-top">
+            <div class="light big-light red"></div>
+            <div class="light small-light yellow"></div>
+            <div class="light small-light green"></div>
+        </div>
+        <div class="pokedex-screen-border">
+            <div id="pokemon-info" class="pokedex-screen">
+                <p>Busca tu Pokémon favorito!</p>
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="Pikachu" class="placeholder-img">
+            </div>
+            <div class="screen-buttons">
+                <div class="red-button"></div>
+                <div class="blue-button"></div>
+            </div>
+        </div>
+        <div class="pokedex-controls">
+            <input type="text" id="pokemon-input" placeholder="Nombre o ID del Pokémon">
+            <button id="search-btn">Buscar</button>
+            <div class="d-pad">
+                <div class="d-pad-vertical"></div>
+                <div class="d-pad-horizontal"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
